@@ -1,0 +1,2003 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MTSS FAQ Guide 2026–2027 | Volusia County Schools</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+
+  :root {
+    --navy: #003057;
+    --teal: #007A8C;
+    --gold: #C8972B;
+    --gold-light: #F5E6C8;
+    --teal-light: #E0F2F5;
+    --teal-mid: #B2DDE5;
+    --bg: #F7F9FA;
+    --white: #FFFFFF;
+    --text: #1A2636;
+    --text-muted: #5A6A7A;
+    --border: #D4DDE6;
+    --shadow: 0 2px 12px rgba(0,48,87,0.09);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+  }
+
+  /* ── HEADER ── */
+  header {
+    background: var(--navy);
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.18);
+  }
+  .header-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 18px 28px 14px;
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .header-title {
+    flex: 1;
+    min-width: 240px;
+  }
+  .header-title .label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    color: var(--teal-mid);
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .header-title h1 {
+    font-family: 'Source Serif 4', serif;
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.2;
+  }
+  .header-title h1 span { color: var(--gold); }
+
+  /* ── SEARCH ── */
+  .search-wrap {
+    position: relative;
+    width: 320px;
+    flex-shrink: 0;
+  }
+  .search-wrap input {
+    width: 100%;
+    padding: 10px 16px 10px 40px;
+    border: 1.5px solid rgba(255,255,255,0.2);
+    border-radius: 8px;
+    background: rgba(255,255,255,0.10);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.88rem;
+    outline: none;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .search-wrap input::placeholder { color: rgba(255,255,255,0.45); }
+  .search-wrap input:focus {
+    border-color: var(--gold);
+    background: rgba(255,255,255,0.15);
+  }
+  .search-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255,255,255,0.5);
+    pointer-events: none;
+    font-size: 15px;
+  }
+  #clear-search {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: rgba(255,255,255,0.5);
+    cursor: pointer;
+    font-size: 16px;
+    padding: 2px 4px;
+    display: none;
+    line-height: 1;
+  }
+  #clear-search:hover { color: var(--white); }
+
+  /* ── SECTION TABS ── */
+  .tabs-bar {
+    background: var(--navy);
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+  .tabs-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+  }
+  .tab-btn {
+    background: none;
+    border: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: rgba(255,255,255,0.55);
+    padding: 8px 14px;
+    cursor: pointer;
+    white-space: nowrap;
+    border-bottom: 2.5px solid transparent;
+    transition: color 0.18s, border-color 0.18s;
+    flex-shrink: 0;
+  }
+  .tab-btn:hover { color: rgba(255,255,255,0.9); }
+  .tab-btn.active { color: var(--gold); border-bottom-color: var(--gold); }
+
+  /* ── MAIN LAYOUT ── */
+  .main {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 32px 28px 60vh;
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+  }
+
+  /* ── SIDEBAR ── */
+  .sidebar {
+    width: 220px;
+    flex-shrink: 0;
+    position: sticky;
+    top: 120px;
+    max-height: calc(100vh - 140px);
+    overflow-y: auto;
+    padding-right: 4px;
+  }
+  .sidebar::-webkit-scrollbar { width: 6px; }
+  .sidebar::-webkit-scrollbar-thumb { background: #CFD8DC; border-radius: 3px; }
+  .sidebar::-webkit-scrollbar-thumb:hover { background: #B0BEC5; }
+  .sidebar::-webkit-scrollbar-track { background: transparent; }
+  .sidebar-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 10px;
+  }
+  .sidebar-nav a {
+    display: block;
+    padding: 7px 12px;
+    border-radius: 6px;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    text-decoration: none;
+    line-height: 1.35;
+    transition: background 0.15s, color 0.15s;
+    margin-bottom: 2px;
+    border-left: 3px solid transparent;
+  }
+  .sidebar-nav a:hover { background: var(--teal-light); color: var(--teal); }
+  .sidebar-nav a.active { background: var(--teal-light); color: var(--teal); border-left-color: var(--teal); font-weight: 600; }
+
+  #no-results {
+    display: none;
+    padding: 40px 0;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+  }
+
+  /* ── CONTENT ── */
+  .content { flex: 1; min-width: 0; }
+
+  /* ── SECTION BLOCKS ── */
+  .faq-section {
+    margin-bottom: 40px;
+    scroll-margin-top: 160px;
+  }
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .section-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+  .section-title {
+    font-family: 'Source Serif 4', serif;
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .intro-banner {
+    background: var(--white);
+    border: 1.5px solid var(--border);
+    border-left: 4px solid var(--teal);
+    border-radius: 10px;
+    padding: 16px 22px;
+    margin-bottom: 28px;
+    display: flex;
+    gap: 24px;
+    align-items: center;
+  }
+  .intro-banner h2 {
+    font-family: 'Source Serif 4', serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 6px;
+  }
+  .intro-left {
+    flex: 1;
+    min-width: 0;
+    border-right: 1px solid var(--border);
+    padding-right: 24px;
+  }
+  .intro-left p {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin: 0;
+  }
+  .intro-right {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .intro-tip {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 0.80rem;
+    color: var(--text-muted);
+  }
+  .intro-tip .tip-icon { font-size: 14px; flex-shrink: 0; margin-top: 1px; }
+
+  /* ── RETURN TO TOP ── */
+  .return-top {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 12px;
+  }
+  .return-top-btn {
+    background: none;
+    border: 1.5px solid var(--border);
+    border-radius: 20px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    padding: 4px 14px;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+  }
+  .return-top-btn:hover { background: var(--teal-light); color: var(--teal); border-color: var(--teal); }
+
+  .expand-collapse-bar {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+  .ec-btn {
+    background: var(--white);
+    border: 1.5px solid var(--border);
+    border-radius: 7px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--teal);
+    padding: 6px 14px;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
+  }
+  .ec-btn:hover { background: var(--teal-light); border-color: var(--teal); }
+
+  .section-count {
+    margin-left: auto;
+    font-size: 0.75rem;
+    background: var(--teal-light);
+    color: var(--teal);
+    border-radius: 20px;
+    padding: 2px 10px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  /* ── ACCORDION ITEMS ── */
+  .faq-item {
+    background: var(--white);
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    margin-bottom: 8px;
+    overflow: hidden;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .faq-item:hover { border-color: var(--teal-mid); box-shadow: var(--shadow); }
+  .faq-item.open { border-color: var(--teal); box-shadow: var(--shadow); }
+
+  .faq-question {
+    width: 100%;
+    background: none;
+    border: none;
+    text-align: left;
+    padding: 16px 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-family: 'DM Sans', sans-serif;
+  }
+  .q-badge {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--teal);
+    background: var(--teal-light);
+    border-radius: 4px;
+    padding: 2px 6px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .q-text {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--text);
+    line-height: 1.45;
+    flex: 1;
+  }
+  .q-chevron {
+    flex-shrink: 0;
+    color: var(--teal);
+    font-size: 16px;
+    margin-top: 1px;
+    transition: transform 0.22s;
+  }
+  .faq-item.open .q-chevron { transform: rotate(180deg); }
+
+  .faq-answer {
+    display: none;
+    padding: 0 20px 18px 20px;
+    border-top: 1px solid var(--teal-light);
+  }
+  .faq-answer.visible { display: block; }
+  .a-inner {
+    padding-top: 14px;
+    font-size: 0.88rem;
+    line-height: 1.7;
+    color: var(--text);
+  }
+  .a-inner p { margin-bottom: 10px; }
+  .a-inner strong { color: var(--navy); font-weight: 600; }
+  .a-inner em { color: var(--teal); font-style: italic; }
+  .a-inner ol, .a-inner ul { padding-left: 22px; margin-bottom: 10px; }
+  .a-inner li { margin-bottom: 6px; }
+  .a-inner .step-block {
+    background: var(--bg);
+    border-left: 3px solid var(--teal);
+    border-radius: 0 6px 6px 0;
+    padding: 10px 14px;
+    margin: 10px 0;
+  }
+  .a-inner .step-block strong { display: block; margin-bottom: 4px; }
+  .a-inner .callout {
+    background: var(--gold-light);
+    border-left: 3px solid var(--gold);
+    border-radius: 0 6px 6px 0;
+    padding: 10px 14px;
+    margin: 10px 0;
+    font-size: 0.85rem;
+    line-height: 1.6;
+  }
+  .a-inner .callout strong { color: #8A6200; }
+  .a-inner .sub-section { margin-top: 12px; }
+  .a-inner .sub-section-title {
+    font-weight: 700;
+    color: var(--navy);
+    font-size: 0.86rem;
+    margin-bottom: 6px;
+    padding-bottom: 3px;
+    border-bottom: 1px solid var(--border);
+  }
+  .a-inner a { color: var(--teal); }
+  .a-inner .tag { display: inline-block; background: var(--teal-light); color: var(--teal); border-radius: 4px; padding: 1px 7px; font-size: 0.78rem; font-weight: 600; margin-right: 4px; }
+
+  /* Search highlight */
+  mark { background: #FFF4B2; border-radius: 2px; padding: 0 1px; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy);
+    color: rgba(255,255,255,0.5);
+    text-align: center;
+    padding: 18px;
+    font-size: 0.78rem;
+  }
+  footer strong { color: rgba(255,255,255,0.8); }
+
+  /* ── MOBILE ── */
+  @media (max-width: 860px) {
+    .sidebar { display: none; }
+
+    /* Header stacks vertically */
+    .header-inner {
+      padding: 12px 16px;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .header-title h1 { font-size: 1.2rem; }
+    .search-wrap { width: 100%; }
+
+    /* Hamburger button */
+    .hamburger {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      top: 14px;
+      right: 16px;
+      background: rgba(255,255,255,0.12);
+      border: 1.5px solid rgba(255,255,255,0.25);
+      border-radius: 8px;
+      width: 38px;
+      height: 38px;
+      cursor: pointer;
+      z-index: 300;
+      flex-direction: column;
+      gap: 5px;
+      padding: 8px;
+    }
+    .hamburger span {
+      display: block;
+      width: 18px;
+      height: 2px;
+      background: #fff;
+      border-radius: 2px;
+      transition: all 0.22s;
+    }
+
+    /* Tabs: single scrollable row */
+    .tabs-inner {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      padding: 0 4px;
+      max-width: 100%;
+    }
+    .tab-btn { font-size: 0.7rem; padding: 8px 10px; }
+
+    /* Main layout */
+    .main { padding: 16px 14px 60px; gap: 0; }
+
+    /* Intro banner stacks */
+    .intro-banner {
+      flex-direction: column;
+      gap: 12px;
+      padding: 14px 16px;
+    }
+    .intro-left {
+      border-right: none;
+      border-bottom: 1px solid var(--border);
+      padding-right: 0;
+      padding-bottom: 12px;
+    }
+
+    /* Accordion tap targets */
+    .faq-question { padding: 14px 14px; }
+    .q-text { font-size: 0.88rem; }
+    .a-inner { font-size: 0.86rem; }
+
+    /* Return to top: floating button */
+    .return-top { display: none; }
+    .fab-top {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: fixed;
+      bottom: 20px;
+      right: 16px;
+      width: 42px;
+      height: 42px;
+      background: var(--teal);
+      color: #fff;
+      border: none;
+      border-radius: 50%;
+      font-size: 18px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+      cursor: pointer;
+      z-index: 200;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+    }
+    .fab-top.visible { opacity: 1; pointer-events: all; }
+
+    /* Expand/collapse bar */
+    .expand-collapse-bar { margin-bottom: 12px; }
+    .ec-btn { font-size: 0.75rem; padding: 5px 10px; }
+  }
+
+  /* Hamburger hidden on desktop */
+  @media (min-width: 861px) {
+    .hamburger { display: none; }
+    .mobile-drawer { display: none !important; }
+    .drawer-overlay { display: none !important; }
+    .fab-top { display: none !important; }
+  }
+
+  /* ── MOBILE DRAWER ── */
+  .drawer-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    z-index: 400;
+  }
+  .drawer-overlay.open { display: block; }
+  .mobile-drawer {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 260px;
+    background: #fff;
+    z-index: 500;
+    box-shadow: 4px 0 20px rgba(0,0,0,0.15);
+    flex-direction: column;
+    transform: translateX(-100%);
+    transition: transform 0.25s ease;
+  }
+  .mobile-drawer.open {
+    display: flex;
+    transform: translateX(0);
+  }
+  .drawer-header {
+    background: var(--navy);
+    padding: 18px 16px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+  }
+  .drawer-title {
+    font-family: 'Source Serif 4', serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #fff;
+  }
+  .drawer-close {
+    background: none;
+    border: none;
+    color: rgba(255,255,255,0.7);
+    font-size: 20px;
+    cursor: pointer;
+    padding: 2px 6px;
+    line-height: 1;
+  }
+  .drawer-close:hover { color: #fff; }
+  .drawer-nav {
+    overflow-y: auto;
+    flex: 1;
+    padding: 12px 0;
+  }
+  .drawer-nav a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 18px;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    text-decoration: none;
+    border-left: 3px solid transparent;
+    transition: background 0.15s, color 0.15s;
+  }
+  .drawer-nav a:hover { background: var(--teal-light); color: var(--teal); }
+  .drawer-nav a.active {
+    background: var(--teal-light);
+    color: var(--teal);
+    border-left-color: var(--teal);
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="header-inner">
+    <div class="header-title">
+      <div class="label">Volusia County Schools &mdash; Student Services</div>
+      <h1>MTSS <span>FAQ</span> Guide <span style="font-weight:400;color:rgba(255,255,255,0.45);font-size:0.95rem;">2026–2027</span></h1>
+    </div>
+    <div class="search-wrap">
+      <span class="search-icon">&#x1F50D;</span>
+      <input type="text" id="search-input" placeholder="Search questions &amp; answers…">
+      <button id="clear-search" title="Clear search">&#x2715;</button>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Open navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="tabs-bar">
+    <div class="tabs-inner" id="tabs-bar"></div>
+  </div>
+</header>
+
+<!-- Mobile drawer -->
+<div class="drawer-overlay" id="drawer-overlay"></div>
+<div class="mobile-drawer" id="mobile-drawer">
+  <div class="drawer-header">
+    <div class="drawer-title">Sections</div>
+    <button class="drawer-close" id="drawer-close">&#x2715;</button>
+  </div>
+  <nav class="drawer-nav" id="drawer-nav"></nav>
+</div>
+
+<!-- Floating return-to-top (mobile) -->
+<button class="fab-top" id="fab-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Return to top">↑</button>
+
+<div class="main">
+  <nav class="sidebar">
+    <div class="sidebar-label">Sections</div>
+    <div class="sidebar-nav" id="sidebar-nav"></div>
+  </nav>
+  <div class="content" id="content">
+    <div class="intro-banner">
+      <div class="intro-left">
+        <h2>Welcome to the MTSS FAQ Guide</h2>
+        <p>This guide provides quick answers to common questions about MTSS procedures, forms, and responsibilities across Volusia County Schools. Use it as a reference any time you need procedural clarity or step-by-step guidance.</p>
+      </div>
+      <div class="intro-right">
+        <div class="intro-tip"><span class="tip-icon">🔍</span><span><strong>Search</strong> — Use the search bar in the top right to find answers by keyword across all sections.</span></div>
+        <div class="intro-tip"><span class="tip-icon">📑</span><span><strong>Browse by Section</strong> — Use the tabs at the top or the left-hand menu to jump directly to a topic.</span></div>
+        <div class="intro-tip"><span class="tip-icon">▾</span><span><strong>Expand &amp; Collapse</strong> — Click any question to reveal the answer, or use the Expand All / Collapse All buttons to view all at once.</span></div>
+        <div class="intro-tip"><span class="tip-icon">💡</span><span><strong>Tip:</strong> Bookmark this page in your browser for quick access anytime — no extra clicks needed!</span></div>
+      </div>
+    </div>
+    <div class="expand-collapse-bar">
+      <button class="ec-btn" id="expand-all">&#x25BC; Expand All</button>
+      <button class="ec-btn" id="collapse-all">&#x25B2; Collapse All</button>
+    </div>
+    <div id="no-results">No questions matched your search. Try different keywords.</div>
+  </div>
+</div>
+
+<footer>
+  <strong>Volusia County Schools</strong> &mdash; MTSS &amp; Section 504 Student Services &bull; For internal staff use only &bull; 2026–2027
+</footer>
+
+<script>
+const SECTIONS = [
+  {
+    id: "mtss-meetings",
+    title: "MTSS Meetings",
+    icon: "🗓️",
+    color: "#007A8C",
+    bg: "#E0F2F5",
+    items: [
+      {
+        q: "What should I do if a teacher requests an MTSS IPST Meeting?",
+        a: `<p>When a teacher submits a Request for an IPST Meeting, follow these procedures:</p>
+<ol>
+  <li class="step-block"><strong>Review the Student Problem-Solving Portfolio for completion</strong>
+    <p>Check that the following forms are completed:</p>
+    <ul>
+      <li><em>Cumulative Review</em></li>
+      <li><em>Parent Contacts &amp; Staff Consultations</em></li>
+      <li><em>Teacher Observations &amp; Problem Analysis</em></li>
+      <li><em>Intervention &amp; Ongoing Progress Monitoring (OPM) Data</em></li>
+      <li><em>Request for Individual Problem-Solving Team (IPST) Meeting</em></li>
+    </ul>
+    <p>Then determine if a formal MTSS meeting is appropriate:</p>
+    <ul>
+      <li><strong>If all required forms are completed AND there is sufficient OPM data</strong> to determine how the student is responding to intervention(s) (typically at least 5–8 data points assessing the SAME skill): Proceed to Step 2.</li>
+      <li><strong>If minor changes are needed:</strong> Inform the teacher to make the necessary changes, then proceed to Step 2.</li>
+      <li><div class="callout"><strong>⚠️ VERY IMPORTANT:</strong> If all forms are <u>not</u> completed OR there is <u>no Ongoing Progress Monitoring (OPM) data</u>: An MTSS meeting likely should <u>not</u> be scheduled. A problem-solving meeting is likely more appropriate. (See "When should I schedule a formal MTSS meeting?" and "What is the difference between a formal MTSS meeting and a problem-solving meeting?")</div></li>
+    </ul>
+  </li>
+  <li class="step-block"><strong>Schedule the MTSS meeting</strong>
+    <ul>
+      <li>Send parent forms home (see "What forms should parents receive when being invited to MTSS meetings?")</li>
+      <li>Send Outlook invitation (see "Who should I invite to the MTSS meeting?")</li>
+    </ul>
+  </li>
+  <li class="step-block"><strong>Facilitate the MTSS meeting</strong> See "What is the recommended process for facilitating an MTSS meeting?" for detailed step-by-step guidance.</li>
+</ol>`
+      },
+      {
+        q: "What is the recommended process for facilitating an MTSS meeting?",
+        a: `<p>Initiate the <em>IPST Meeting Minutes &amp; Team Decision</em> event in FOCUS, then follow this structured approach:</p>
+<ol>
+  <li class="step-block"><strong>Begin with introductions</strong> Welcome all participants and identify each team member present.</li>
+  <li class="step-block"><strong>State the meeting purpose</strong> Clearly explain the goal of the meeting (e.g., to review the student's progress and response to interventions).</li>
+  <li class="step-block"><strong>Set expectations for documentation</strong> Let participants know you'll be asking targeted questions and recording responses throughout the meeting.</li>
+  <li class="step-block"><strong>Capture Meeting Minutes</strong> Begin with obtaining parent concerns (if present), then proceed through the guided questions, recording participant responses.</li>
+  <li class="step-block"><strong>Record the team's decision</strong> Click on <em>Team Decision</em> from the left-hand menu. Complete the form, documenting the team's decision and reviewing the parent acknowledgement statements.</li>
+  <li class="step-block"><strong>Finalize the Event</strong> Obtain participant signatures (or document virtual participation), scan and upload the signature page (if applicable), then lock the event.</li>
+  <li class="step-block"><strong>Proceed to next steps</strong> Complete any follow-up actions based on the team's documented decision.</li>
+</ol>`
+      },
+      {
+        q: "Which IPST forms should be completed during different types of MTSS meetings?",
+        a: `<p>Use the appropriate documentation form based on meeting type:</p>
+<div class="sub-section">
+  <div class="sub-section-title">Academic or Behavioral MTSS Meetings</div>
+  <ul>
+    <li>Use the <em>IPST Meeting Minutes &amp; Team Decision</em> form to guide discussion and capture notes.</li>
+    <li>Complete the <em>Team Decision</em> section to document final outcomes.</li>
+  </ul>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">Attendance MTSS Meetings</div>
+  <ul>
+    <li>Use the <em>Attendance/Homeless Problem Analysis &amp; Intervention Plan</em> form to structure the conversation, record responses, and finalize team decisions.</li>
+  </ul>
+</div>`
+      },
+      {
+        q: "When should I schedule a formal MTSS meeting?",
+        a: `<p>A formal MTSS meeting is required in the following scenarios:</p>
+<ul>
+  <li>The student shows poor or questionable response to intensive interventions <strong>based on documented Ongoing Progress Monitoring (OPM) data</strong></li>
+  <li>A follow-up MTSS meeting was scheduled at a previous meeting</li>
+  <li>A parent requests a meeting or an IDEA evaluation</li>
+  <li>An Attendance MTSS meeting is needed (use the <em>Attendance/Homeless Problem Analysis &amp; Intervention Plan</em> form)</li>
+  <li>An emergency MTSS meeting is needed</li>
+</ul>
+<div class="callout"><strong>⚠️ Important:</strong> A student needing intervention/support does <strong>not</strong> automatically require a formal MTSS meeting. Interventions can and should begin as soon as the need is identified—teachers/staff should not wait for a meeting to start providing interventions/supports. If a teacher requests a meeting but has not yet implemented interventions or does not have OPM data, a <strong>problem-solving meeting</strong> should be held instead.</div>`
+      },
+      {
+        q: "What is the difference between a formal MTSS meeting and a problem-solving meeting?",
+        a: `<div class="callout"><strong>Key Distinction:</strong> Problem-solving meetings help teams <em>plan</em> interventions; formal MTSS meetings help teams <em>evaluate</em> intervention effectiveness and make data-based decisions about next steps.</div>
+<div class="sub-section">
+  <div class="sub-section-title">Formal MTSS Meeting — held when:</div>
+  <ul>
+    <li>Interventions have been implemented for a reasonable time <strong>and</strong> sufficient OPM data is available to review the student's Response to Interventions</li>
+    <li>A parent requests a meeting or evaluation</li>
+    <li>An attendance MTSS meeting is needed</li>
+    <li>An emergency meeting is required</li>
+    <li>Consent for evaluation is being discussed/recommended</li>
+  </ul>
+  <p><strong>Documentation:</strong> Use the <em>IPST Meeting Minutes &amp; Team Decision</em> form (or <em>Attendance/Homeless Problem Analysis &amp; Intervention Plan</em> for attendance meetings).</p>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">Problem-Solving Meeting — held when:</div>
+  <ul>
+    <li>A student's needs have been identified but interventions have not yet been implemented</li>
+    <li>The team needs to collaborate on determining appropriate interventions and establishing a progress monitoring plan</li>
+  </ul>
+  <p><strong>Documentation:</strong> Document meeting discussions in the <em>MTSS Problem Solving Meeting</em> form, structured using the 4-step PAIR process:</p>
+  <ul>
+    <li><strong>P – Problem Identification:</strong> Clearly identify/define the problem</li>
+    <li><strong>A – Analysis of Problem:</strong> Analyze why the problem is occurring</li>
+    <li><strong>I – Intervention Implementation:</strong> Develop an intervention plan</li>
+    <li><strong>R – Response to Intervention:</strong> Determine how the student's response will be measured</li>
+  </ul>
+</div>`
+      },
+      {
+        q: "What forms should parents receive when being invited to MTSS meetings?",
+        a: `<p>Provide the following forms to parents/guardians when sending MTSS meeting invitations:</p>
+<ul>
+  <li>Parent Meeting Notification <em>or</em> Attendance Meeting Parent Notification</li>
+  <li>Parent Input Form (if not already provided)</li>
+  <li>Family Guide to MTSS (located in Supplements)</li>
+  <li>Guide to Student Support Brochure (located in Supplements)</li>
+  <li>Consent for Screening (if necessary)</li>
+</ul>`
+      },
+      {
+        q: "What is the protocol if parents don't attend an MTSS meeting when they were expected?",
+        a: `<p>Document the date and method the parent notice was provided, along with any other communication attempts. During the scheduled meeting time, attempt to reach the parent by phone to offer phone/virtual participation or the option to reschedule.</p>
+<div class="sub-section">
+  <div class="sub-section-title">Non-Parent-Requested Meetings</div>
+  <ul>
+    <li><strong>If parent is reached:</strong> Offer phone participation or reschedule based on their preference.</li>
+    <li><strong>If unable to reach parent:</strong> The team may either:
+      <ul>
+        <li>Proceed with the meeting and provide the parent with a copy of the meeting minutes and team decision, <strong>OR</strong></li>
+        <li>Reschedule and send a new meeting notice (lock the previous notice and initiate a new meeting form)</li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">Parent-Requested Meetings</div>
+  <ul>
+    <li><strong>1st scheduled meeting – If unable to reach parent:</strong> Reschedule, send a new invitation, and make additional contact attempts.</li>
+    <li><strong>Rescheduled meeting – If unable to reach parent:</strong> Document all attempts and methods. The team may proceed and provide the parent with a copy of the meeting minutes and team decision.</li>
+  </ul>
+</div>
+<div class="callout"><strong>Note:</strong> In any scenario, if the parent confirms by phone that the team may proceed without them, the meeting can move forward with their verbal confirmation documented in the meeting minutes.</div>`
+      },
+      {
+        q: "Who should I invite to the MTSS meeting?",
+        a: `<div class="sub-section">
+  <div class="sub-section-title">Required Invitees</div>
+  <ul>
+    <li>Parent/Guardian</li>
+    <li>All of the student's teachers</li>
+    <li>School Psychologist</li>
+    <li>School Social Worker (for Attendance Meetings)</li>
+  </ul>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">Optional Invitees</div>
+  <ul>
+    <li>School Counselor (especially for behavioral concerns)</li>
+    <li>Any educator who can provide valuable input about the student</li>
+  </ul>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">Required Attendees</div>
+  <ul>
+    <li>MTSS Meeting Facilitator</li>
+    <li>Parent/Guardian (document all notification attempts if unable to attend)</li>
+    <li>At least one of the student's teachers (or documented teacher input if no teacher can attend)</li>
+  </ul>
+</div>
+<div class="callout"><strong>Best Practice:</strong> At least 3 team members should be present, with at least one being a teacher, for a formal MTSS meeting. While school psychologists and social workers should always be invited, they may not always be able to attend. <strong>If you anticipate needing their expertise, consult with them prior to the meeting.</strong></div>`
+      },
+      {
+        q: "What should I do if the team recommends an IDEA evaluation, but the parent/guardian declines consent?",
+        a: `<p>Parents have the right to decline an IDEA evaluation, and consent must always be voluntary. Follow these procedures:</p>
+<ol>
+  <li class="step-block"><strong>Document the team decision</strong> Select the Team Decision option indicating that the parent declines consent for evaluation.</li>
+  <li class="step-block"><strong>Obtain parent signature</strong> Print the Team Decision page and obtain the parent's signature next to this selection (required). If the parent participated virtually or by phone, send the Team Decision page home to obtain their signature.</li>
+  <li class="step-block"><strong>Upload the signed Team Decision</strong> Upload the signed Team Decision page to the event.</li>
+  <li class="step-block"><strong>Complete the Notice of Consent for Evaluation</strong> Initiate the consent form and share the recommended evaluation assessments with the parent.</li>
+  <li class="step-block"><strong>Request parent completion of Section 7</strong> Ask the parent to complete Section 7, reminding them they may select Yes or No for each statement.</li>
+  <li class="step-block"><strong>Upload signed consent (if completed)</strong> If the parent completes Section 7, upload the signed consent to the Consent event. If the parent declines Section 7, proceed to the next step.</li>
+  <li class="step-block"><strong>Inactivate the consent event</strong> Set the Notice of Evaluation Request for Consent event to inactive and document the reason. If you do not have access to set inactive, email the Coordinator.</li>
+  <li class="step-block"><strong>Lock the IPST meeting event</strong> Lock the <em>IPST Meeting Minutes &amp; Team Decision</em> event.</li>
+</ol>`
+      },
+      {
+        q: "What should I do if a parent withdraws their request for evaluation during the MTSS meeting?",
+        a: `<ol>
+  <li class="step-block"><strong>Document the withdrawal</strong> Select the Team Decision option: "Parent withdraws request for evaluation."</li>
+  <li class="step-block"><strong>Obtain parent signature</strong> Print the Team Decision page and obtain the parent's signature (required). If the parent participated virtually or by phone, send the Team Decision page home.</li>
+  <li class="step-block"><strong>Upload the signed Team Decision</strong> Upload the signed Team Decision page to the event.</li>
+  <li class="step-block"><strong>Lock the event</strong> Lock the <em>IPST Meeting Minutes &amp; Team Decision</em> event.</li>
+</ol>
+<div class="callout"><strong>⚠️ Important:</strong> You must select the "Parent withdraws request for evaluation" option any time a parent withdraws their evaluation request—<strong>even if the team proceeds with 504 consideration.</strong> This selection is required whenever you are not conducting an IDEA evaluation based on a parent request.</div>`
+      }
+    ]
+  },
+  {
+    id: "parent-requests",
+    title: "Parent Requests",
+    icon: "👨‍👩‍👧",
+    color: "#A0522D",
+    bg: "#FAF0E6",
+    items: [
+      {
+        q: "What should I do if a parent submits a private evaluation?",
+        a: `<p>When a parent submits a private evaluation, it is treated as a parent request. Follow these procedures:</p>
+<ol>
+  <li class="step-block"><strong>Schedule an MTSS meeting within 30 days</strong> Follow standard parent request procedures (see "What should I do if a parent requests an evaluation or MTSS meeting?" for detailed steps).</li>
+  <li class="step-block"><strong>Submit the evaluation for district review</strong>
+    <div class="sub-section">
+      <div class="sub-section-title">Initiate the appropriate review event in FOCUS:</div>
+      <ul>
+        <li>For <strong>psychological evaluations:</strong> Initiate the <em>Psychological Report Review</em> form</li>
+        <li>For <strong>speech-language evaluations:</strong> Initiate the <em>Speech-Language Report Review</em> form</li>
+      </ul>
+    </div>
+    <div class="sub-section">
+      <div class="sub-section-title">Complete the review submission:</div>
+      <ul>
+        <li>Enter information in the top portion of the form</li>
+        <li>Upload the private evaluation to the 'Uploads' section</li>
+        <li>Email the appropriate coordinator:
+          <ul>
+            <li><strong>Psychological Report Reviews:</strong> James Barringer</li>
+            <li><strong>Speech/Language Report Reviews:</strong> Carolyn Renfro</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+    <div class="sub-section">
+      <div class="sub-section-title">Lock the event:</div>
+      <ul>
+        <li>After receiving confirmation that the evaluation has been reviewed, lock the <em>Psychological Report Review</em> or <em>Speech-Language Report Review</em> event</li>
+      </ul>
+    </div>
+  </li>
+</ol>
+<div class="sub-section">
+  <div class="sub-section-title">Special Considerations:</div>
+  <ul>
+    <li><strong>If the private evaluation leads to an IDEA evaluation request:</strong> Include the use of the private evaluation as part of the evaluation procedures (question #6 on the <em>Notice of Evaluation and Request for Consent</em> form — check "Review existing data which includes:" and enter "Private Evaluation")</li>
+    <li><strong>Gifted evaluations:</strong> For gifted private evaluations, the School Counselor (not MTSS Chair) should follow the submission steps above and use the <em>Gifted Consent for Evaluation</em> form to obtain consent. An MTSS meeting is <strong>not</strong> required for Gifted evaluations.</li>
+    <li><strong>Public school evaluations:</strong> Public school evaluation reports do not need to be reviewed by the district specialist. Those evaluations are reviewed by the school's assigned evaluator(s).</li>
+  </ul>
+</div>`
+      },
+      {
+        q: "What should I do if a parent requests an evaluation or MTSS IPST Meeting?",
+        a: `<ol>
+  <li class="step-block"><strong>Document the parent's request in FOCUS</strong> Complete the <em>Request for IPST Meeting</em> form.</li>
+  <li class="step-block"><strong>Schedule the MTSS meeting within 30 days</strong> The meeting must be held within 30 days of the parent's request.</li>
+  <li class="step-block"><strong>Send parent forms home</strong> See "What forms should parents receive when being invited to MTSS meetings?" for the complete list.</li>
+  <li class="step-block"><strong>Notify teachers</strong> Email all relevant teachers to inform them of the request and direct them to complete the required IPST forms.</li>
+  <li class="step-block"><strong>Send calendar invitation</strong> Send an Outlook invitation to all required attendees.</li>
+  <li class="step-block"><strong>Facilitate the MTSS meeting</strong> See "What is the recommended process for facilitating an MTSS meeting?" for step-by-step guidance.</li>
+</ol>
+<div class="callout"><strong>⚠️ Important:</strong> If the parent withdraws their request for an evaluation during the meeting, follow the parent request withdrawal procedures.</div>`
+      },
+      {
+        q: "What should I do if a parent provides a doctor's note and/or diagnosis?",
+        a: `<p>Follow standard established parent request procedures (see "What should I do if a parent requests an evaluation or MTSS meeting?" for details).</p>
+<div class="callout"><strong>Remember:</strong> Any of the following should be considered as a parent request:
+  <ul>
+    <li>Verbal requests</li>
+    <li>Written requests</li>
+    <li>Submission of a private evaluation</li>
+    <li>Submission of a diagnosis</li>
+    <li>Submission of a doctor's note and/or prescription</li>
+  </ul>
+</div>`
+      },
+      {
+        q: "What is the protocol if a homeschooled student's parent requests an evaluation?",
+        a: `<ol>
+  <li class="step-block"><strong>Schedule an MTSS meeting within 30 days</strong> The meeting must be held within 30 days of receiving the request.</li>
+  <li class="step-block"><strong>Send parent forms home:</strong>
+    <div class="sub-section">
+      <div class="sub-section-title">Meeting Forms:</div>
+      <ul>
+        <li>Parent Meeting Notification</li>
+        <li>Parent Input Form</li>
+        <li>Family Guide to MTSS</li>
+        <li>Guide to Student Support Brochure</li>
+      </ul>
+    </div>
+    <div class="sub-section">
+      <div class="sub-section-title">Student Problem-Solving Portfolio Forms:</div>
+      <ul>
+        <li>Cumulative Review</li>
+        <li>Parent Contacts &amp; Staff Consultations</li>
+        <li>Teacher Observations &amp; Problem Analysis</li>
+        <li>Intervention &amp; Ongoing Progress Monitoring Data</li>
+      </ul>
+    </div>
+    <div class="callout"><strong>Note:</strong> Request that parents complete the Student Problem-Solving Portfolio forms prior to the meeting. <strong>These forms are NOT required</strong> but should be provided as an opportunity to gain additional information and insight.</div>
+  </li>
+  <li class="step-block"><strong>Facilitate the MTSS meeting and obtain consent</strong>
+    <ul>
+      <li>Conduct the MTSS meeting following established procedures</li>
+      <li>Obtain consent for all suspected exceptionalities</li>
+      <li>Follow procedures for submitting signed consent forms</li>
+    </ul>
+  </li>
+</ol>`
+      },
+      {
+        q: "What should I do if a parent withdraws their request for evaluation during the MTSS meeting?",
+        a: `<ol>
+  <li class="step-block"><strong>Document the withdrawal</strong> Select the Team Decision option: "Parent withdraws request for evaluation."</li>
+  <li class="step-block"><strong>Obtain parent signature</strong> Print the Team Decision page and obtain the parent's signature (required). If the parent participated virtually or by phone, send the Team Decision page home.</li>
+  <li class="step-block"><strong>Upload the signed Team Decision</strong> Upload the signed Team Decision page to the event.</li>
+  <li class="step-block"><strong>Lock the event</strong> Lock the <em>IPST Meeting Minutes &amp; Team Decision</em> event.</li>
+</ol>
+<div class="callout"><strong>⚠️ Important:</strong> You must select the "Parent withdraws request for evaluation" option any time a parent withdraws their evaluation request—<strong>even if the team proceeds with 504 consideration.</strong> This selection is required whenever you are not conducting an IDEA evaluation based on a parent request.</div>`
+      }
+    ]
+  },
+  {
+    id: "consent-evaluation",
+    title: "Consent for Evaluation",
+    icon: "✍️",
+    color: "#2E7D4F",
+    bg: "#E6F4EC",
+    items: [
+      {
+        q: "What is the next step after obtaining signed consent for evaluation from a parent?",
+        a: `<p>Prompt processing is <strong>IMPERATIVE</strong>. Submit all consent documentation for processing within <strong>24–48 hours</strong> of receipt.</p>
+<ol>
+  <li class="step-block"><strong>Document receipt information</strong> Record the date signed consent was received and who received it in the <em>For Office Use Only</em> box on the consent form.</li>
+  <li class="step-block"><strong>Upload to FOCUS</strong> Scan and upload the signed consent form in the uploads section of the <em>Notice of Evaluation and Request for Consent</em> event.</li>
+  <li class="step-block"><strong>Email ESE Consent within 48 hours</strong>
+    <p>Send to: <a href="mailto:eseconsent@volusia.k12.fl.us">eseconsent@volusia.k12.fl.us</a><br>
+    CC: All evaluators (e.g., School Psychologist, Social Worker, SLP) and the Student Staffing Specialist</p>
+    <ul>
+      <li><strong>Attachment:</strong> Signed consent form</li>
+      <li><strong>Subject Line:</strong> "Initial – [student's ALPHA code]"</li>
+      <li><strong>Email Body must include:</strong> School name, Student name, ALPHA code, Date signed consent received, Indicate if the student is bilingual</li>
+    </ul>
+  </li>
+</ol>`
+      },
+      {
+        q: "What are the MTSS Chair responsibilities when an administrator requests an emergency evaluation for a student?",
+        a: `<div class="sub-section">
+  <div class="sub-section-title">If an MTSS meeting has already occurred and consent has been obtained:</div>
+  <p>No action needed from the MTSS Chair. The administrator will follow their procedures for requesting an emergency evaluation.</p>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">If an MTSS meeting has NOT occurred and consent has NOT been obtained:</div>
+  <ul>
+    <li>Schedule and conduct the MTSS meeting following established procedures</li>
+    <li>Obtain signed consent for evaluation</li>
+    <li>Follow the procedures for submitting consent forms</li>
+    <li>The administrator will then follow their procedures for requesting an emergency evaluation</li>
+  </ul>
+</div>`
+      },
+      {
+        q: "How do I determine which evaluation components to select?",
+        a: `<p>Evaluation components will auto-populate in FOCUS based on the suspected disability(ies) selected. However, <strong>always verify</strong> the selected components using the <em>ESE Testing Components</em> document to ensure accuracy and completeness.`
+      },
+      {
+        q: "What steps should be taken if consent for evaluation has been sent home but not returned by the parent/guardian?",
+        a: `<p>Make at least <strong>three documented attempts</strong> using different communication methods (e.g., sent home with student, email, phone, US Mail) over a reasonable timeframe. Document all attempts in the <em>Parent Contacts &amp; Staff Consultations</em> form.</p>
+<p>If unsuccessful after these attempts, email the MTSS Coordinator to request that the consent be moved to inactive. Include in your email:</p>
+<ul>
+  <li>All dates consent was sent or contact was attempted</li>
+  <li>Methods used for each attempt</li>
+  <li>Any parent responses or communication received</li>
+</ul>`
+      },
+      {
+        q: "Who is legally authorized to sign consent for evaluation for a student?",
+        a: `<ul>
+  <li><strong>Students 17 years or younger:</strong> Any custodial parent/guardian (indicated in FOCUS with the 'pink hammer' symbol)</li>
+  <li><strong>Students 18 years or older:</strong> The student must sign consent themselves</li>
+</ul>`
+      },
+      {
+        q: "What is the protocol when parents disagree about consenting to evaluation for a suspected disability?",
+        a: `<p>Contact the MTSS Coordinator for guidance. These situations require case-by-case review to ensure compliance with legal requirements and district procedures.</p>`
+      },
+      {
+        q: "Where can I access the procedural safeguards?",
+        a: `<p>Procedural Safeguards can be found in the MTSS Supplements tab in FOCUS or accessed through these links:</p>
+<ul>
+  <li><strong>English:</strong> <a href="http://www.fldoe.org/core/fileparse.php/7690/urlt/0070135-procedural.pdf" target="_blank">FLDOE Procedural Safeguards (English)</a></li>
+  <li><strong>Spanish:</strong> <a href="http://www.fldoe.org/core/fileparse.php/7690/urlt/0070136-safeguards-span.pdf" target="_blank">FLDOE Procedural Safeguards (Spanish)</a></li>
+</ul>`
+      },
+      {
+        q: "How do I modify a signed consent for evaluation?",
+        a: `<ol>
+  <li class="step-block"><strong>Consult with evaluators</strong> Discuss the proposed modifications with all relevant evaluators before proceeding.</li>
+  <li class="step-block"><strong>Notify the parent/guardian</strong> Provide written notification of the changes to the consent.</li>
+  <li class="step-block"><strong>Document the modification</strong> On the original signed consent, complete the 'Revisions to Evaluation Plan' section in the 'For Office Use Only' box.</li>
+  <li class="step-block"><strong>Upload to FOCUS</strong> Scan and upload the modified consent to the <em>Eligibility Determination Meeting</em> event in the ESE tab.</li>
+  <li class="step-block"><strong>Email ESE Consent</strong>
+    <p>Send to: <a href="mailto:eseconsent@volusia.k12.fl.us">eseconsent@volusia.k12.fl.us</a><br>
+    CC: Any additional evaluators and the Student Staffing Specialist</p>
+    <ul>
+      <li><strong>Attachment:</strong> Modified consent form</li>
+      <li><strong>Subject Line:</strong> "Modification – [ALPHA]"</li>
+      <li><strong>Email Body must include:</strong> School name, Student name, Student ALPHA</li>
+    </ul>
+  </li>
+</ol>`
+      }
+    ]
+  },
+  {
+    id: "attendance",
+    title: "Attendance",
+    icon: "📅",
+    color: "#1A6B3C",
+    bg: "#E8F5EE",
+    items: [
+      {
+        q: "When should an Attendance MTSS Meeting be held?",
+        a: `<p>An attendance meeting must be held in the following scenarios:</p>
+<ul>
+  <li><strong>Pattern of Nonattendance:</strong> 5 unexcused absences within a calendar month</li>
+  <li><strong>Habitual Truancy:</strong> 15 unexcused absences during a 90-day period</li>
+</ul>
+<div class="callout"><strong>Note:</strong> An attendance meeting can also be held anytime there are concerns regarding a student's attendance.</div>`
+      },
+      {
+        q: "What are the MTSS Attendance Meeting procedures?",
+        a: `<ol>
+  <li class="step-block"><strong>Schedule the meeting</strong> Include all teachers and your Social Worker on the Outlook invitation.</li>
+  <li class="step-block"><strong>Notify and invite parents/guardians</strong> Use the <em>Attendance Meeting Parent Notification</em> form.</li>
+  <li class="step-block"><strong>Facilitate the MTSS meeting</strong>
+    <ul>
+      <li>Use the <em>Attendance/Homeless Problem Analysis &amp; Intervention Plan</em> form to document meeting minutes and team decisions</li>
+      <li>Complete one of the following:
+        <ul>
+          <li><em>Attendance Contract</em> (during 1st initial attendance meeting), OR</li>
+          <li><em>Attendance Referral</em> (during follow-up meeting if needed)</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+  <li class="step-block"><strong>Provide parent with Notice of Right to Appeal</strong> Located in Supplements.</li>
+  <li class="step-block"><strong>Obtain signatures</strong> Collect all required signatures on meeting documents.</li>
+  <li class="step-block"><strong>Provide a copy of the meeting minutes to parent/guardian</strong> Give the parent a physical copy at the meeting.</li>
+  <li class="step-block"><strong>Follow up with Social Worker if not in attendance</strong> Ensure the Social Worker is informed of meeting outcomes.</li>
+  <li class="step-block"><strong>⚠️ VERY IMPORTANT: Send meeting minutes via FOCUS Communications</strong> Parents must be sent a copy of the meeting minutes with team recommendations documented via FOCUS Communications, even if the parent attended the meeting. (See "How do I send parents Attendance Meeting Minutes &amp; Recommendations via FOCUS Communications?" for detailed steps.)</li>
+</ol>`
+      },
+      {
+        q: "How do I send parents Attendance Meeting Minutes & Recommendations via FOCUS Communications?",
+        a: `<div class="sub-section">
+  <div class="sub-section-title">Save Meeting Minutes to Computer:</div>
+  <ol>
+    <li>Within the <em>Attendance/Homeless Problem Analysis &amp; Intervention Plan</em> form, click <strong>Print</strong></li>
+    <li>In the 'Select Steps to Print' dialog box, click <strong>Disable Watermark</strong>, then click <strong>Preview</strong></li>
+    <li>In the preview screen, click <strong>Print</strong></li>
+    <li>In the print preview dialog box, click the drop-down arrow for <strong>Destination</strong> and select <strong>Save as PDF</strong></li>
+    <li>Click <strong>Save</strong></li>
+    <li>When prompted, choose a location to save your file (e.g., "Desktop")</li>
+    <li>Change the file name to an appropriate name (e.g., "[Student Name] Attendance Meeting Minutes"), then click <strong>Save</strong></li>
+  </ol>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">Compose FOCUS Communications Email:</div>
+  <ol>
+    <li>From the FOCUS main menu, click <strong>Students</strong>, then <strong>Communication</strong></li>
+    <li>From the left-hand menu, click <strong>Compose</strong></li>
+    <li>In the top right-hand corner, click <strong>Use Template</strong></li>
+    <li>Click in the Title field and type "MTSS Attendance"</li>
+    <li>Select <strong>MTSS Attendance Meeting Minutes &amp; Recommendations</strong></li>
+    <li>Within the template, select the student</li>
+  </ol>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">Attach File to FOCUS Communications Email:</div>
+  <ol>
+    <li>Within the template, click <strong>File</strong></li>
+    <li>Click <strong>Choose a file or drag it here</strong>, navigate to the location of the file, and select the meeting minutes document</li>
+  </ol>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">Complete &amp; Send Email:</div>
+  <ol>
+    <li>Click the <strong>Copy Self</strong> field</li>
+    <li>Next to Letterhead, click <strong>▼</strong> and select your school's letterhead</li>
+    <li>Click <strong>Send</strong></li>
+  </ol>
+</div>
+<div class="callout"><strong>📹 Video Tutorials:</strong>
+  <ul>
+    <li><a href="https://scribehow.com/embed-preview/How_to_Save_a_Form_to_Your_Desktop_and_Attach_to_FOCUS_Communications_Email__CpJbPOs3Svqz1fd9IASHIw?as=video&size=flexible&voice=shimmer&scaleMode=cover" target="_blank">How to save the form and attach to FOCUS Communications Email</a></li>
+    <li><a href="https://scribehow.com/embed-preview/Compose_and_Send_Attendance_Meeting_Minutes_to_ParentsGuardians_Using_Template_in_FOCUS__mhHyS1WLTkmJuwZfi1U3bg?as=video&size=flexible&voice=shimmer&scaleMode=cover" target="_blank">How to compose the email using the attendance template</a></li>
+  </ul>
+</div>`
+      },
+      {
+        q: "How do I obtain a copy of the attendance email sent to parent/guardian in FOCUS Communications?",
+        a: `<ol>
+  <li>From the student's profile, select <strong>Letter Logging</strong> from the menu</li>
+  <li>Click <strong>Generate Letter</strong> (if not already done — if this option is not visible, the letter has already been generated; proceed to the next step)</li>
+  <li>Click the <strong>download</strong> icon to download a copy of the email</li>
+</ol>
+<div class="callout"><strong>📹 Video Tutorial:</strong> <a href="https://scribehow.com/embed-preview/Generate_a_Copy_of_Letter_in_Letter_Logging___5ZYxBheRIqZQCqanoJ-_Q?as=video&size=flexible&voice=shimmer&scaleMode=cover" target="_blank">Generate a copy of letter in Letter Logging</a></div>`
+      },
+      {
+        q: "What MTSS documentation is required for an Attendance MTSS meeting?",
+        a: `<p>The following IPST forms are highly recommended:</p>
+<ul>
+  <li><em>Cumulative Review</em></li>
+  <li><em>Parent Contacts &amp; Staff Consultations</em></li>
+  <li><em>Teacher Observations &amp; Problem Analysis</em></li>
+  <li><em>Intervention &amp; Ongoing Progress Monitoring</em> (documenting attendance interventions)</li>
+  <li><em>Request for Individual Problem-Solving Team (IPST) Meeting</em></li>
+</ul>`
+      },
+      {
+        q: "How should attendance be addressed for ESE students?",
+        a: `<p>Attendance concerns for ESE students can be addressed via the MTSS Team or the ESE Team depending on the nature of the concern:</p>
+<div class="sub-section">
+  <div class="sub-section-title">If attendance issues are related to the student's exceptionality:</div>
+  <p>Contact the Case Manager and Student Staffing Specialist (SSS).</p>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">If attendance issues are not disability-related:</div>
+  <p>Follow standard MTSS procedures.</p>
+</div>
+<div class="callout"><strong>Important:</strong> Attendance concerns should always be addressed during IEP Review meetings as part of the "whole child" discussion.</div>`
+      },
+      {
+        q: "What district reports are available to review student attendance?",
+        a: `<p>The following district attendance reports are available:</p>
+<ul>
+  <li><strong>Student Absences with MTSS Indicators:</strong> Provides a list of students with an <em>MTSS Attendance/Homeless Problem Analysis &amp; Intervention Plan</em> form on file</li>
+  <li><strong>VCS Habitual Truant Report:</strong> Provides a list of students on your campus who are currently considered habitually truant</li>
+</ul>`
+      }
+    ]
+  },
+  {
+    id: "ipst-forms",
+    title: "MTSS IPST Forms",
+    icon: "📋",
+    color: "#B56000",
+    bg: "#FEF3E2",
+    items: [
+      {
+        q: "What MTSS documentation is required for students with an EWS (Early Warning System) Alert on the MTSS Report?",
+        a: `<p>The following IPST forms are required:</p>
+<ul>
+  <li><em>Intervention &amp; Ongoing Progress Monitoring (OPM) Data</em> form to document the intervention plan(s) the student is receiving</li>
+  <li><em>Parent Contacts &amp; Staff Consultations</em> form to document communication with the parent/guardian</li>
+</ul>`
+      },
+      {
+        q: "What MTSS documentation is required for students with a Behavior Alert on the MTSS Report?",
+        a: `<p>The following IPST forms are required:</p>
+<ul>
+  <li><em>Intervention &amp; Ongoing Progress Monitoring (OPM) Data</em> form, specifically the <strong>Behavior Intervention</strong> step, to document the behavioral intervention plan(s)</li>
+  <li><em>Parent Contacts &amp; Staff Consultations</em> form to document communication with the parent/guardian <strong>(highly recommended)</strong></li>
+</ul>`
+      },
+      {
+        q: "What MTSS documentation is required when a student is referred for an IDEA evaluation?",
+        a: `<p>All forms within the Student Problem Solving Portfolio are required:</p>
+<ul>
+  <li><em>Cumulative Review</em></li>
+  <li><em>Parent Contacts &amp; Staff Consultations</em></li>
+  <li><em>Teacher Observations &amp; Problem Analysis</em></li>
+  <li><em>Intervention &amp; Ongoing Progress Monitoring (OPM) Data</em></li>
+  <li><em>Request for IPST Meeting</em></li>
+</ul>
+<div class="callout"><strong>Note:</strong> This requirement does not apply to evaluations for Speech Impairment only or for students suspected to be Gifted. (See the Speech Only section for specific procedures.)</div>`
+      },
+      {
+        q: "How can I generate a report of all students with active MTSS IPST FOCUS forms?",
+        a: `<p>There are two ways to pull MTSS reports:</p>
+<div class="sub-section">
+  <div class="sub-section-title">Method 1: SSS Event Reporting</div>
+  <ol>
+    <li>Navigate to <strong>SSS → Event Reporting</strong></li>
+    <li>Click on <strong>MTSS</strong> under Programs</li>
+    <li>Select your desired date range</li>
+    <li>Under <strong>Events</strong>, scroll down to the "VCS MTSS 2.0" forms section</li>
+    <li>Click on the specific event/form you want to view</li>
+    <li>Click <strong>Reports</strong>, then <strong>Run Detailed</strong></li>
+  </ol>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">Method 2: SSS Event Reporting by Category – SIS10851 (District Reports) <span class="tag">New</span></div>
+  <p>A new report is available under District Reports that displays all MTSS events/forms that have been initiated for students on your campus. Each event/form may have a status such as open, complete, locked, deleted, or inactive.</p>
+  <ol>
+    <li>Go to <strong>District Reports</strong></li>
+    <li>Locate the <strong>SSS Event Reporting by Category – SIS10851</strong> report (located in Special Programs)</li>
+    <li>Click <strong>Run</strong></li>
+    <li>Select <strong>MTSS</strong> from the SSS Program dropdown</li>
+    <li>Click <strong>Run</strong></li>
+  </ol>
+  <p>To refine your results:</p>
+  <ol start="6">
+    <li>Use filters to narrow by specific forms (e.g., <em>Notice of Evaluation &amp; Request for Consent</em>, <em>Request for IPST Meeting</em>)</li>
+    <li>Use the <strong>Event Status</strong> filter to view a specific status (e.g., type "open" or "complete")</li>
+    <li>Click the green <strong>"+"</strong> button to add additional filters as needed</li>
+  </ol>
+</div>`
+      },
+      {
+        q: "A student has \"had MTSS done before\" — does the teacher need to \"start over\"?",
+        a: `<p><strong>No.</strong> Think of MTSS as <strong>ongoing support</strong>, not something we start and stop. Previous MTSS documentation is valuable background information—it tells us what has already been tried and learned about the student.</p>
+<p>However, we need <strong>updated information and forms</strong> when:</p>
+<ul>
+  <li>A student continues to receive Tier 2/3 interventions</li>
+  <li>A student isn't responding positively to intensive intervention(s)</li>
+  <li>A parent requests an evaluation</li>
+  <li>An evaluation is happening at the same time as interventions</li>
+  <li>A student appears on the MTSS Report with an EWS and/or Behavior Alert</li>
+</ul>
+<div class="callout">In these situations, we don't "start over," but we <strong>update our understanding and documentation</strong> (using the IPST forms) to make sure we're providing the right support <em>now</em>. MTSS is about continuous problem-solving as the student's needs evolve.</div>`
+      }
+    ]
+  },
+  {
+    id: "ohi",
+    title: "Other Health Impaired (OHI)",
+    icon: "🏥",
+    color: "#7B3FA0",
+    bg: "#F2E8F8",
+    items: [
+      {
+        q: "Where can I find the Physicians Information Report (OHI/OI/TBI) form?",
+        a: `<p>The Physician's Information Report Form can be found in the <strong>MTSS Supplements tab</strong> of the <em>Notice of Evaluation and Request for Consent</em> event in FOCUS.</p>`
+      },
+      {
+        q: "Can I provide the Physicians Information Report (OHI Form) to a parent in advance of an MTSS meeting?",
+        a: `<p><strong>No.</strong> Do NOT initiate/open the consent form solely to generate and provide the OHI form. This form should only be generated and provided as part of obtaining consent for a formal evaluation request.</p>
+<div class="callout"><strong>Important reminders:</strong>
+  <ul>
+    <li>Always sign and date the bottom of the form before providing it to parents/guardians</li>
+    <li>Document the date you received the completed form back from the physician</li>
+  </ul>
+</div>`
+      },
+      {
+        q: "What are the next steps after receiving the completed OHI Form?",
+        a: `<ol>
+  <li class="step-block"><strong>Document receipt</strong> Record the date received and who received it at the bottom of the form.</li>
+  <li class="step-block"><strong>Upload to FOCUS</strong> Scan and upload the completed form to the <em>Eligibility Determination Meeting</em> event in the ESE tab (Uploads section).</li>
+  <li class="step-block"><strong>Notify the Student Staffing Specialist</strong> Email the SSS to inform them the OHI form has been uploaded to the Eligibility event.</li>
+  <li class="step-block"><strong>File the original</strong> Place the original form in the student's yellow MTSS cumulative folder.</li>
+</ol>
+<div class="callout"><strong>Note:</strong> If you receive the completed form before the Eligibility event has been initiated, scan and email the completed form directly to the SSS and indicate that the eligibility event has not yet been initiated.</div>`
+      },
+      {
+        q: "How do I add OHI exceptionality to a locked consent form and request the Physician's Information Report after consent has been processed?",
+        a: `<div class="sub-section">
+  <div class="sub-section-title">To modify the consent:</div>
+  <p>Follow the consent modification procedures. (See "How do I modify a consent form?" in the Consent for Evaluation section for detailed steps.)</p>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">To obtain the OHI form:</div>
+  <p>Email the MTSS Coordinator for assistance in generating the OHI form.</p>
+</div>`
+      },
+      {
+        q: "What should I do if a parent needs another OHI form after the consent event has been locked?",
+        a: `<div class="sub-section">
+  <div class="sub-section-title">If the OHI form WAS generated with the original consent:</div>
+  <p>You can print another copy from the locked event:</p>
+  <ol>
+    <li>Navigate to the Locked Events tab in FOCUS</li>
+    <li>Locate and open the <em>Notice of Evaluation and Request for Consent</em> event (click 'View')</li>
+    <li>Click the Print button</li>
+    <li>Unselect all forms except the OHI form (found under MTSS Supplements)</li>
+    <li>Click Preview, then Print Form</li>
+  </ol>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">If the OHI form was NOT generated with the original consent:</div>
+  <p>Email the MTSS Coordinator for assistance in generating the form.</p>
+</div>`
+      }
+    ]
+  },
+  {
+    id: "speech-only",
+    title: "Speech Only",
+    icon: "🗣️",
+    color: "#1565A8",
+    bg: "#E3EFFC",
+    items: [
+      {
+        q: "What should be done if a teacher has concerns about a student's speech, and what is the process if a Speech Impairment evaluation is recommended?",
+        a: `<div class="sub-section">
+  <div class="sub-section-title">Teacher Responsibilities:</div>
+  <ol>
+    <li class="step-block"><strong>Contact the parent/guardian</strong> Share observed concerns and inform them that the next step will include an informal observation by the Speech-Language Pathologist (SLP).</li>
+    <li class="step-block"><strong>Consult with the SLP</strong> Share concerns and request an informal observation.</li>
+    <li class="step-block"><strong>Follow up with the parent/guardian</strong> After the SLP observation, share the SLP's recommendations and inform the parent of next steps (e.g., implement classroom interventions/strategies, referral for speech evaluation, etc.).</li>
+  </ol>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">MTSS Chair Responsibilities:</div>
+  <p>If the SLP recommends a formal IDEA evaluation for Speech Impairment, prepare the <em>Notice of Evaluation &amp; Request for Consent</em> form and provide it to the parent/guardian to obtain consent. Once signed consent is received, follow procedures for submitting signed consent for processing.</p>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">Required MTSS Documentation:</div>
+  <ul>
+    <li><em>Cumulative Review</em></li>
+    <li><em>Parent Contacts &amp; Staff Consultations</em></li>
+    <li><em>Teacher Observations &amp; Problem Analysis</em> (recommended)</li>
+  </ul>
+</div>`
+      },
+      {
+        q: "What is the procedure when a teacher or parent suspects additional exceptionalities for a student with a Speech Impairment-only IEP?",
+        a: `<p>A student with an IEP for Speech Impairment only is still considered a student with a disability. Therefore, the re-evaluation process is conducted through the IEP team, just as it would be for any other re-evaluation.</p>
+<div class="callout"><strong>Important:</strong> Teachers are still required to complete all MTSS forms within the Student Problem-Solving Portfolio.</div>
+<div class="sub-section">
+  <div class="sub-section-title">Teacher Responsibilities:</div>
+  <ol>
+    <li class="step-block"><strong>Complete MTSS documentation</strong> Complete all forms within the Student Problem-Solving Portfolio. (See "What MTSS documentation is required when a student is referred for an IDEA evaluation?" for the complete list.)</li>
+    <li class="step-block"><strong>Alert the IEP team</strong> Notify the Student Staffing Specialist (SSS) and/or ESE Case Manager of the additional concerns.</li>
+  </ol>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">IEP Team:</div>
+  <p>The IEP team will proceed with the re-evaluation process.</p>
+</div>
+<div class="callout"><strong>Note:</strong> If the teacher needs support completing IPST forms or determining appropriate interventions, they should reach out to the MTSS Chair or Academic Coach.</div>`
+      }
+    ]
+  },
+  {
+    id: "fba-bip",
+    title: "FBA &amp; BIP",
+    icon: "🧠",
+    color: "#6A1B9A",
+    bg: "#F3E5F5",
+    items: [
+      {
+        q: "When should consent for a Functional Behavior Assessment (FBA) or Behavior Intervention Plan (BIP) be obtained?",
+        a: `<p>Consent for an FBA/BIP should be <em>considered</em> if any of the following conditions are met:</p>
+<ul>
+  <li>The student demonstrates poor or questionable response after Tier 1 and Tier 2 interventions have been implemented with fidelity</li>
+  <li>The student requires immediate intervention to prevent harm to themselves or others</li>
+  <li>The student has caused significant property damage or destruction</li>
+</ul>`
+      },
+      {
+        q: "What forms are used to obtain consent for an FBA/BIP, and how do I determine which one is appropriate?",
+        a: `<div class="sub-section">
+  <div class="sub-section-title">1. Consent for Screening form</div>
+  <ul>
+    <li>Use when requesting an FBA/BIP <strong>without</strong> an IDEA evaluation for ESE consideration</li>
+    <li>Appropriate for behavioral interventions that are part of the general MTSS process</li>
+  </ul>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">2. Notice of Evaluation and Request for Consent form</div>
+  <ul>
+    <li>Use when the FBA/BIP is part of a formal IDEA evaluation for ESE consideration</li>
+  </ul>
+</div>
+<div class="callout"><strong>Important Note:</strong> If consent for an FBA/BIP has already been obtained within the current school year, you do not need to request consent again. Instead, check "Review existing data which includes:" on the consent form and enter "FBA/BIP" in the corresponding field.</div>`
+      },
+      {
+        q: "Who is responsible for completing the FBA/BIP?",
+        a: `<p>The <strong>MTSS Chair</strong> is responsible for facilitating the meeting to complete the FBA/BIP for general education students.</p>
+<div class="callout"><strong>Important:</strong> The MTSS Chair does NOT complete the FBA/BIP alone. The FBA/BIP should be completed <strong>collaboratively</strong> with a team of educators and individuals who are knowledgeable about the student.</div>`
+      },
+      {
+        q: "What if there is already a signed consent for an FBA/BIP?",
+        a: `<p>If consent has already been obtained during the current school year, <strong>no additional consent is required</strong> to update or modify the FBA/BIP.</p>`
+      },
+      {
+        q: "How long is a signed consent valid, and do we need to obtain a new one each year?",
+        a: `<p>A signed consent remains valid as long as the Behavior Intervention Plan (BIP) is <strong>current and actively implemented</strong>. If the BIP has not been actively implemented during the current school year, new consent must be obtained before conducting a new FBA or developing a new BIP.</p>
+<div class="callout"><strong>Note:</strong> Parents/guardians should be kept informed throughout the FBA/BIP process. Document all communication in the <em>Parent Contacts &amp; Staff Consultations</em> form.</div>`
+      },
+      {
+        q: "What is the timeline for completing an FBA and implementing a BIP once consent is obtained?",
+        a: `<p>The FBA and BIP should be completed within <strong>30 days</strong> of receiving parental consent.</p>`
+      },
+      {
+        q: "Can a BIP be updated without obtaining new consent if the student's needs change?",
+        a: `<p><strong>Yes.</strong> Updates can be made without obtaining new consent if either:</p>
+<ul>
+  <li>The original consent was obtained within the current school year, OR</li>
+  <li>The current BIP is actively being implemented</li>
+</ul>
+<div class="callout"><strong>Important:</strong> Parents/guardians must be informed of all changes to the intervention plan. Document all communication in the <em>Parent Contacts &amp; Staff Consultations</em> form.</div>`
+      },
+      {
+        q: "What should I do if a parent declines consent for an FBA/BIP?",
+        a: `<ol>
+  <li class="step-block"><strong>Offer the option to decline on the consent form</strong> Remind the parent that they have the option to decline consent on the consent form and encourage them to sign and return it indicating their decision.</li>
+  <li class="step-block"><strong>If the parent does not wish to sign the form</strong> Document the denial at the bottom of the consent form (e.g., "Parent declines to consent to FBA/BIP at this time"), sign, and date the notation.</li>
+  <li class="step-block"><strong>Upload the documentation</strong> Scan and upload the consent form with the notation to the event.</li>
+</ol>
+<div class="callout"><strong>Note:</strong> This procedure applies to consent obtained using the <em>Consent for Screening</em> form. If a parent declines consent on the <em>Notice of Evaluation and Request for Consent</em> form, follow the parent denial procedures.</div>`
+      },
+      {
+        q: "What should I do if a parent does not return the FBA/BIP consent form?",
+        a: `<p>Document all consent attempts in the <em>Parent Contacts &amp; Staff Consultations</em> form, including the date and method of each attempt.</p>
+<p>If you have not received consent after at least <strong>3 attempts</strong> using different communication methods, email the MTSS Coordinator to request that the consent form be moved to the inactive tab. Include all dates and methods of attempted contact in your email.</p>`
+      },
+      {
+        q: "Is parent attendance required during the development of the FBA/BIP?",
+        a: `<p><strong>No.</strong> The development of the FBA/BIP may occur over several sessions and does not require parent attendance at every meeting. However, parents <strong>must have the opportunity to provide input</strong> and <strong>must remain informed</strong> of all team decisions and changes to the intervention plan throughout the process.</p>`
+      }
+    ]
+  },
+  {
+    id: "multi-tiered",
+    title: "Multi-Tiered Support",
+    icon: "📊",
+    color: "#00696F",
+    bg: "#E0F4F5",
+    items: [
+      {
+        q: "What is the difference between Tier 2 and Tier 3 Interventions?",
+        a: `<div class="sub-section">
+  <div class="sub-section-title">Tier 2 Interventions</div>
+  <p>Typically involve <strong>small group support</strong> targeting specific skill deficits common to the group.</p>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">Tier 3 Interventions</div>
+  <p>More intensive and precisely tailored to <strong>individual student needs</strong>, featuring smaller groups or individual instruction with <strong>more frequent progress monitoring</strong>.</p>
+</div>
+<div class="callout">The key distinction is that Tier 3 provides a higher level of support with greater individualization based on the student's specific needs.</div>`
+      },
+      {
+        q: "What is the difference between an intervention and an accommodation?",
+        a: `<div class="sub-section">
+  <div class="sub-section-title">Interventions</div>
+  <ul>
+    <li><strong>Teach new skills</strong> to close achievement gaps</li>
+    <li>Build student capacity through targeted instruction</li>
+    <li>Temporary—goal is to reduce or eliminate the need for support over time</li>
+    <li>Delivered in addition to core instruction</li>
+    <li><strong>Examples:</strong> Explicit phonics instruction, small-group math instruction, behavior replacement training</li>
+  </ul>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">Accommodations</div>
+  <ul>
+    <li><strong>Provide access</strong> to instruction without changing what is taught</li>
+    <li>Remove barriers but do not teach missing skills</li>
+    <li>Often maintained long-term as ongoing support</li>
+    <li>Implemented during regular instruction and assessment</li>
+    <li><strong>Examples:</strong> Extended time, preferential seating, text-to-speech, reduced distractions</li>
+  </ul>
+</div>
+<div class="callout"><strong>Key Difference:</strong> Interventions build skills; accommodations provide access to learning.</div>`
+      }
+    ]
+  },
+  {
+    id: "screenings",
+    title: "Screenings",
+    icon: "👁️",
+    color: "#2E6B4A",
+    bg: "#E8F5EE",
+    items: [
+      {
+        q: "What should I do if a student fails a hearing and/or vision screening?",
+        a: `<p>Follow the specific recommendations provided by the appropriate assessor:</p>
+<ul>
+  <li><strong>Hearing screenings:</strong> Consult with the Speech/Language Pathologist (SLP)</li>
+  <li><strong>Vision screenings:</strong> Consult with the School Nurse</li>
+</ul>`
+      },
+      {
+        q: "Should we delay obtaining consent for evaluation if a student has failed a hearing and/or vision screening?",
+        a: `<p><strong>No.</strong> Do not withhold or delay consent for evaluation when a student fails a screening. Instead:</p>
+<ul>
+  <li>Proceed with obtaining consent as normal</li>
+  <li>Inform all evaluators (school psychologist, SLP, etc.) of the failed screening results</li>
+  <li>Follow the specific recommendations provided by the assessor</li>
+  <li>Ensure all relevant information is incorporated into the evaluation process</li>
+</ul>`
+      }
+    ]
+  },
+  {
+    id: "prek-students",
+    title: "Pre-K Students",
+    icon: "🧒",
+    color: "#C0392B",
+    bg: "#FDECEA",
+    items: [
+      {
+        q: "What are the procedures when a teacher or parent has concerns about a Pre-K student's development or language?",
+        a: `<p>Follow these steps for Pre-K initial referral:</p>
+<ol>
+  <li class="step-block"><strong>Contact the Pre-K Support Teacher</strong> The Pre-K teacher contacts their assigned support teacher to consult and initiate the screening process.</li>
+  <li class="step-block"><strong>Schedule and document parent meeting</strong> The Pre-K teacher and Pre-K Support Teacher schedule a meeting with parents to discuss concerns. Document the meeting in the MTSS tab using the <em>Parent Contacts &amp; Staff Consultations</em> form (Contact #1).</li>
+  <li class="step-block"><strong>Conduct the parent conference</strong> During the conference, the Pre-K Support Teacher and teacher:
+    <ul>
+      <li>Discuss concerns with the parent</li>
+      <li>Obtain the <em>Permission to Screen</em> consent form</li>
+      <li>Review the purpose of the following screening documents:
+        <ul>
+          <li>ASQ (Ages &amp; Stages Questionnaire) — both parent and teacher complete</li>
+          <li>Vision and Hearing screening (provide copy of Permission to Screen to the nurse)</li>
+          <li>Pre-K Social History</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+  <li class="step-block"><strong>Upload screening results and alert Pre-K Support Teacher</strong> Once all documents are returned:
+    <ul>
+      <li>Upload the ASQ, Vision/Hearing Screeners, and Pre-K Social History to FOCUS under the MTSS tab in the <em>Parent Contacts &amp; Staff Consultations</em> form opened in Step 2</li>
+      <li>Alert the Pre-K Support Teacher that screening results have been uploaded</li>
+    </ul>
+  </li>
+  <li class="step-block"><strong>School Psychologist consultation</strong> The Pre-K Support Teacher contacts their assigned School Psychologist to review screening results. The School Psychologist:
+    <ul>
+      <li>May recommend BDI-3 screener at this time</li>
+      <li>Reviews parent conference notes, screening results, and Pre-K Social History</li>
+      <li>Consults with the Pre-K Support Teacher regarding evaluation consent and next steps</li>
+    </ul>
+  </li>
+  <li class="step-block"><strong>Generate consent (if applicable)</strong> If an evaluation is recommended, generate the <em>VCS 2.0: PK Initial Consent</em> form in FOCUS and schedule a follow-up meeting.</li>
+  <li class="step-block"><strong>Conduct follow-up meeting</strong> The Pre-K teacher and Pre-K Support Teacher schedule a meeting with parents to discuss screening results and next steps. Document the meeting in the <em>Parent Contacts &amp; Staff Consultations</em> form (Contact #2). If applicable, the PreK Teacher and/or PreK Support Teacher explain the consent to parents, obtain signatures, and provide procedural safeguards.</li>
+  <li class="step-block"><strong>Upload signed consent</strong> The Pre-K Support Teacher uploads the signed <em>Notice of Evaluation and Request for Consent</em> to FOCUS and notifies the School Psychologist, SLP, and ESE Consent using the scripted email template (see "What is the next step after obtaining signed consent for evaluation from a parent?").</li>
+</ol>`
+      },
+      {
+        q: "What are the procedures when a teacher or parent has concerns about a Pre-K student's speech?",
+        a: `<p>Follow these steps for Pre-K initial referral (speech only):</p>
+<ol>
+  <li class="step-block"><strong>Identify speech concerns and request SLP observation</strong>
+    <ul>
+      <li>Teacher and/or parent identifies concerns regarding speech</li>
+      <li>Teacher contacts the SLP to request an informal observation/conversation with the student and provide recommendations</li>
+    </ul>
+  </li>
+  <li class="step-block"><strong>Contact the Early Learning Support Teacher</strong> The Early Learning Support Teacher:
+    <ul>
+      <li>Provides the teacher with the <em>Permission to Screen</em> form (housed in Teams)</li>
+      <li>Opens the <em>Parent Contacts &amp; Staff Consultations</em> event in the MTSS tab of FOCUS</li>
+      <li>Adds the student information to the MTSS tracking sheet in Teams</li>
+    </ul>
+  </li>
+  <li class="step-block"><strong>Conduct initial parent conference (Conference #1)</strong> The Pre-K teacher schedules a meeting with the parent(s) to discuss concerns. During the meeting:
+    <ul>
+      <li>Document the concerns in the <em>Parent Contacts &amp; Staff Consultations</em> event in the MTSS tab of FOCUS</li>
+      <li>Obtain the parent's written permission to screen for hearing and vision ONLY using the <em>Permission to Screen</em> form</li>
+      <li>Upload the signed <em>Permission to Screen</em> form to the <em>Parent Contacts &amp; Staff Consultations</em> event</li>
+      <li>Deliver the signed <em>Permission to Screen</em> form to the nurse or SLP's mailbox</li>
+    </ul>
+  </li>
+  <li class="step-block"><strong>Complete screenings</strong>
+    <ul>
+      <li>Nurse completes vision screening</li>
+      <li>SLP completes hearing screening</li>
+      <li>Results are documented on the <em>Screening Report</em> form</li>
+      <li>The completed <em>Screening Report</em> form is returned to the teacher by the nurse or SLP</li>
+    </ul>
+  </li>
+  <li class="step-block"><strong>Upload screening results to FOCUS</strong> The teacher uploads the completed <em>Screening Report</em> form to the <em>Parent Contacts &amp; Staff Consultations</em> event.</li>
+  <li class="step-block"><strong>SLP consultation</strong>
+    <ul>
+      <li>Teacher and Early Learning Support Teacher contact the SLP for guidance on whether a formal evaluation is needed</li>
+      <li>SLP reviews their classroom observation with the teacher/Early Learning Support Teacher</li>
+      <li>During the consultation, the Early Learning Support Teacher generates the <em>VCS 2.0: PK Initial Consent</em> event in FOCUS</li>
+      <li>Early Learning Support Teacher prints the <em>VCS 2.0: PK Initial Consent</em> form and a copy of Procedural Safeguards</li>
+    </ul>
+  </li>
+  <li class="step-block"><strong>Conduct follow-up parent conference if formal evaluation is needed (Conference #2)</strong> The teacher schedules a meeting with the parent, teacher, and Early Learning Support Teacher (SLP may also be invited). During the meeting:
+    <ul>
+      <li>Discuss the results of the screenings and next steps with the parent(s)</li>
+      <li>Document the discussion in the <em>Parent Contacts &amp; Staff Consultations</em> event</li>
+      <li>Explain the <em>VCS 2.0: PK Initial Consent</em> form to the parent(s) and provide the Procedural Safeguards document</li>
+      <li>Obtain parent signature on the <em>VCS 2.0: PK Initial Consent</em> form for formal evaluation of speech</li>
+    </ul>
+  </li>
+  <li class="step-block"><strong>Upload signed consent to FOCUS</strong>
+    <ul>
+      <li>Early Learning Support Teacher uploads the signed consent form to FOCUS</li>
+      <li>Early Learning Support Teacher notifies the SLP and ESE Consent using the scripted email template (see "What is the next step after obtaining signed consent for evaluation from a parent?")</li>
+    </ul>
+  </li>
+</ol>`
+      },
+      {
+        q: "What should I do if a parent of a Pre-K student who does not attend a VCS Pre-K program requests an evaluation?",
+        a: `<p>Direct the parent to contact <strong>Child Find</strong> for a free developmental screening.</p>
+<div class="callout"><strong>Child Find Contact Information:</strong><br>Phone: (386) 734-7190, Extension 52841</div>`
+      }
+    ]
+  },
+  {
+    id: "esol",
+    title: "ESOL Students",
+    icon: "🌐",
+    color: "#C75000",
+    bg: "#FEF0E8",
+    items: [
+      {
+        q: "Can the same Tier 2 and Tier 3 interventions be used for both ESOL and non-ESOL students?",
+        a: `<p><strong>Yes,</strong> the same interventions <strong>can</strong> be used for both ESOL and non-ESOL students, with appropriate adaptations.</p>
+<ul>
+  <li><strong>Data-driven approach:</strong> Intervention selection should always be driven by individual student data and identified needs, regardless of ESOL status.</li>
+  <li><strong>Focus on the skill deficit:</strong> If both an ESOL and a non-ESOL student exhibit the same deficit (e.g., phonological awareness), the same evidence-based intervention can be appropriate.</li>
+  <li><strong>Adaptations for ESOL students may include:</strong>
+    <ul>
+      <li>Visual aids and manipulatives</li>
+      <li>Sentence stems and frames</li>
+      <li>Bilingual resources where appropriate</li>
+      <li>Explicit vocabulary instruction</li>
+      <li>Slower pacing and more repetition</li>
+      <li>Opportunities for interaction and language practice</li>
+    </ul>
+  </li>
+</ul>
+<div class="callout"><strong>Remember:</strong> ESOL services provided by an ESOL teacher are part of the student's <em>core instruction</em>, not Tier 2 or 3 intervention.</div>`
+      },
+      {
+        q: "Can ESOL services be considered Tier 2 or Tier 3 intervention?",
+        a: `<p><strong>No.</strong> ESOL services provided by an ESOL teacher are part of the student's core instruction, not Tier 2 or 3 intervention. These services focus on developing English language proficiency, not addressing specific academic or behavioral deficits beyond language acquisition.</p>`
+      },
+      {
+        q: "Can ESOL students be evaluated for learning disabilities before completing two years in the ESOL program?",
+        a: `<p><strong>Yes,</strong> ESOL students can be evaluated for learning disabilities regardless of their time in the ESOL program. The "2-year rule" applies only to retention decisions, not to evaluation eligibility.</p>
+<div class="sub-section">
+  <div class="sub-section-title">Key Principles:</div>
+  <ul>
+    <li><strong>No student can be denied access to an assessment because they are an English Language Learner</strong></li>
+    <li>All students, including ESOL students, go through the complete MTSS process when an exceptionality is suspected</li>
+    <li>Evaluation decisions are made at the MTSS meeting using comprehensive data, including English instruction exposure time</li>
+    <li>No additional district-level permissions are required beyond standard MTSS protocols</li>
+  </ul>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">Important Considerations:</div>
+  <ul>
+    <li>While evaluations can occur within the first two years, the team must carefully differentiate between language acquisition challenges and potential learning disabilities</li>
+    <li>If language acquisition is determined to be the primary factor in academic difficulties, the team may recommend extending the intervention period beyond two years</li>
+    <li>Two years is not a definitive threshold—each case requires individualized consideration</li>
+  </ul>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">Language Dominance Assessment — collect and analyze:</div>
+  <ul>
+    <li>Home language survey results</li>
+    <li>Native language proficiency assessments</li>
+    <li>English language proficiency assessments</li>
+    <li>Classroom performance in both languages (when applicable)</li>
+    <li>Parent/teacher observations of language use and fluency</li>
+    <li>Response to interventions in both languages (when available)</li>
+  </ul>
+</div>
+<div class="sub-section">
+  <div class="sub-section-title">Key Questions for Problem-Solving with LEP Students:</div>
+  <ul>
+    <li><strong>Background History:</strong> What is the student's educational history in their native country? What is their immigration history?</li>
+    <li><strong>Early/Preschool Experiences:</strong> What were their early developmental milestones and any preschool experiences, if applicable?</li>
+    <li><strong>Schooling Factors:</strong> What has been the quality and consistency of their schooling in both their native language and English?</li>
+    <li><strong>Current Performance:</strong> How is the student performing in all academic areas? Are there patterns of strengths and weaknesses across different subjects and in both languages?</li>
+    <li><strong>Language Considerations:</strong> What is the student's current level of English proficiency in listening, speaking, reading, and writing?</li>
+  </ul>
+</div>`
+      }
+    ]
+  }
+];
+
+// ── BUILD DOM ──
+function buildTabs() {
+  const bar = document.getElementById('tabs-bar');
+  SECTIONS.forEach((s, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'tab-btn' + (i === 0 ? ' active' : '');
+    btn.dataset.target = s.id;
+    btn.innerHTML = s.title.replace(/&amp;/g,'&');
+    btn.addEventListener('click', () => scrollToSection(s.id));
+    bar.appendChild(btn);
+  });
+}
+
+function buildSidebar() {
+  const nav = document.getElementById('sidebar-nav');
+  SECTIONS.forEach((s, i) => {
+    const a = document.createElement('a');
+    a.href = '#' + s.id;
+    a.dataset.target = s.id;
+    a.className = i === 0 ? 'active' : '';
+    a.innerHTML = s.icon + ' ' + s.title.replace(/&amp;/g,'&');
+    a.addEventListener('click', e => { e.preventDefault(); scrollToSection(s.id); });
+    nav.appendChild(a);
+  });
+}
+
+function buildContent() {
+  const content = document.getElementById('content');
+  SECTIONS.forEach(s => {
+    const sec = document.createElement('div');
+    sec.className = 'faq-section';
+    sec.id = s.id;
+
+    sec.innerHTML = `
+      <div class="section-header">
+        <div class="section-icon" style="background:${s.bg};color:${s.color}">${s.icon}</div>
+        <div class="section-title">${s.title}</div>
+        <div class="section-count">${s.items.length} question${s.items.length > 1 ? 's' : ''}</div>
+      </div>`;
+
+    s.items.forEach((item, idx) => {
+      const div = document.createElement('div');
+      div.className = 'faq-item';
+      div.dataset.sectionId = s.id;
+      div.innerHTML = `
+        <button class="faq-question" aria-expanded="false">
+          <span class="q-badge">Q</span>
+          <span class="q-text">${item.q}</span>
+          <span class="q-chevron">▾</span>
+        </button>
+        <div class="faq-answer">
+          <div class="a-inner">${item.a}</div>
+        </div>`;
+      div.querySelector('.faq-question').addEventListener('click', () => toggleItem(div));
+      sec.appendChild(div);
+    });
+
+    // Return to top button
+    const rtt = document.createElement('div');
+    rtt.className = 'return-top';
+    rtt.innerHTML = '<button class="return-top-btn" onclick="window.scrollTo({top:0,behavior:\'smooth\'})">↑ Return to top</button>';
+    sec.appendChild(rtt);
+
+    content.appendChild(sec);
+  });
+}
+
+function toggleItem(div) {
+  const open = div.classList.contains('open');
+  div.classList.toggle('open', !open);
+  div.querySelector('.faq-question').setAttribute('aria-expanded', !open);
+  const ans = div.querySelector('.faq-answer');
+  ans.classList.toggle('visible', !open);
+}
+
+// ── SCROLL & ACTIVE STATE ──
+function setActive(id) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.target === id));
+  document.querySelectorAll('.sidebar-nav a').forEach(a => a.classList.toggle('active', a.dataset.target === id));
+  document.querySelectorAll('.drawer-nav a').forEach(a => a.classList.toggle('active', a.dataset.target === id));
+}
+
+function getHeaderHeight() {
+  return document.querySelector('header').offsetHeight;
+}
+
+function scrollToSection(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  setActive(id);
+  const top = el.getBoundingClientRect().top + window.scrollY - getHeaderHeight() - 16;
+  window.scrollTo({ top, behavior: 'smooth' });
+}
+
+function updateActiveOnScroll() {
+  const headerH = getHeaderHeight() + 24;
+  const sections = SECTIONS.map(s => document.getElementById(s.id)).filter(Boolean);
+  let current = sections[0].id;
+  for (const sec of sections) {
+    const rect = sec.getBoundingClientRect();
+    if (rect.top <= headerH) {
+      current = sec.id;
+    }
+  }
+  setActive(current);
+}
+
+window.addEventListener('scroll', updateActiveOnScroll, { passive: true });
+
+// ── SEARCH ──
+const searchInput = document.getElementById('search-input');
+const clearBtn = document.getElementById('clear-search');
+
+function normalizeText(str) {
+  return str.toLowerCase().replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+}
+
+function highlightText(html, query) {
+  if (!query) return html;
+  const stripped = html.replace(/<[^>]+>/g, ' ');
+  const escaped = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return html.replace(new RegExp(`(${escaped})`, 'gi'), '<mark>$1</mark>');
+}
+
+function doSearch(query) {
+  query = query.trim().toLowerCase();
+  clearBtn.style.display = query ? 'block' : 'none';
+
+  let totalVisible = 0;
+
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const q = item.querySelector('.q-text');
+    const a = item.querySelector('.a-inner');
+    const qOrig = q.getAttribute('data-orig') || q.innerHTML;
+    const aOrig = a.getAttribute('data-orig') || a.innerHTML;
+    if (!q.getAttribute('data-orig')) { q.setAttribute('data-orig', qOrig); a.setAttribute('data-orig', aOrig); }
+
+    if (!query) {
+      item.style.display = '';
+      q.innerHTML = qOrig;
+      a.innerHTML = aOrig;
+      item.classList.remove('open');
+      item.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+      item.querySelector('.faq-answer').classList.remove('visible');
+      totalVisible++;
+      return;
+    }
+
+    const qNorm = normalizeText(qOrig);
+    const aNorm = normalizeText(aOrig);
+    const matches = qNorm.includes(query) || aNorm.includes(query);
+
+    item.style.display = matches ? '' : 'none';
+    if (matches) {
+      totalVisible++;
+      q.innerHTML = highlightText(qOrig, query);
+      a.innerHTML = highlightText(aOrig, query);
+      if (query) { item.classList.add('open'); item.querySelector('.faq-question').setAttribute('aria-expanded','true'); item.querySelector('.faq-answer').classList.add('visible'); }
+    } else {
+      q.innerHTML = qOrig; a.innerHTML = aOrig;
+    }
+  });
+
+  document.querySelectorAll('.faq-section').forEach(sec => {
+    const vis = [...sec.querySelectorAll('.faq-item')].some(i => i.style.display !== 'none');
+    sec.style.display = vis ? '' : 'none';
+  });
+
+  document.getElementById('no-results').style.display = totalVisible === 0 ? 'block' : 'none';
+}
+
+searchInput.addEventListener('input', () => doSearch(searchInput.value));
+clearBtn.addEventListener('click', () => { searchInput.value = ''; doSearch(''); searchInput.focus(); });
+
+// ── EXPAND / COLLAPSE ALL ──
+document.getElementById('expand-all').addEventListener('click', () => {
+  document.querySelectorAll('.faq-item').forEach(item => {
+    if (item.style.display === 'none') return;
+    item.classList.add('open');
+    item.querySelector('.faq-question').setAttribute('aria-expanded', 'true');
+    item.querySelector('.faq-answer').classList.add('visible');
+  });
+});
+document.getElementById('collapse-all').addEventListener('click', () => {
+  document.querySelectorAll('.faq-item').forEach(item => {
+    item.classList.remove('open');
+    item.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+    item.querySelector('.faq-answer').classList.remove('visible');
+  });
+});
+
+// ── MOBILE DRAWER ──
+function buildDrawerNav() {
+  const nav = document.getElementById('drawer-nav');
+  SECTIONS.forEach(s => {
+    const a = document.createElement('a');
+    a.href = '#' + s.id;
+    a.dataset.target = s.id;
+    a.innerHTML = s.icon + ' ' + s.title.replace(/&amp;/g, '&');
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      closeDrawer();
+      scrollToSection(s.id);
+    });
+    nav.appendChild(a);
+  });
+}
+
+function openDrawer() {
+  document.getElementById('mobile-drawer').classList.add('open');
+  document.getElementById('drawer-overlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeDrawer() {
+  document.getElementById('mobile-drawer').classList.remove('open');
+  document.getElementById('drawer-overlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+document.getElementById('hamburger').addEventListener('click', openDrawer);
+document.getElementById('drawer-close').addEventListener('click', closeDrawer);
+document.getElementById('drawer-overlay').addEventListener('click', closeDrawer);
+
+// Floating return-to-top button visibility
+const fabTop = document.getElementById('fab-top');
+window.addEventListener('scroll', () => {
+  fabTop.classList.toggle('visible', window.scrollY > 300);
+}, { passive: true });
+
+// ── INIT ──
+buildTabs();
+buildSidebar();
+buildDrawerNav();
+buildContent();
+updateActiveOnScroll();
+</script>
+</body>
+</html>
